@@ -4408,6 +4408,7 @@ kings_rock = {
 }
 gaweton = { 
 	location = 221
+	inland = yes
 	color = { 
 		0 0 128 
 	}

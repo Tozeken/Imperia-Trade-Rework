@@ -1658,7 +1658,6 @@ shadow_swamp = {
 }
 haraagtseda = { 
 	location = 5460
-	inland = yes
 	color = { 
 		23 188 120 
 	}
@@ -3158,7 +3157,6 @@ golkora = {
 }
 eastern_salahad = { 
 	location = 2901
-	inland = yes
 	color = { 
 		255 138 12 
 	}

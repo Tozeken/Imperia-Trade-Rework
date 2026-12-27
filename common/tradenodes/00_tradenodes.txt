@@ -4065,7 +4065,7 @@ bay_of_chills = {
 	}
 }
 beepeck = { 
-	location = 164
+	location = 166
 	inland = yes
 	color = { 
 		169 127 74 
